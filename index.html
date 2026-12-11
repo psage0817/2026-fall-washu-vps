@@ -8,6 +8,27 @@
 <body>
     <h1>Sage's Class Homepage!!</h1>
     <h2>Exercises</h2>
+    <p id="clock"></p>
+
+    <script>
+        function updateClock() {
+            let now = new Date();
+
+            let cst = now.toLocaleTimeString("en-US", {
+                timeZone: "America/Chicago"
+            });
+
+            let pst = now.toLocaleTimeString("en-US", {
+                timeZone: "America/Los_Angeles"
+            });
+
+            document.getElementById("clock").innerHTML =
+                "CST: " + cst + " | PST: " + pst;
+        }
+
+        updateClock();
+        setInterval(updateClock, 1000);
+    </script>
     <ul>
         <li><a href="profile.html">Profile</a></li>
         <li><a href="https://www.figma.com/design/Jzg8cdvoXIfK3bViZ9Jtfv/Exercise--Poster?node-id=68-2&t=0wjQ5xnBathk42IB-1">Poster</a></li>
@@ -40,7 +61,7 @@
     <ul>
         <li><a href= "project1/index.html">P1. Restaurant Menu Variations</a></li>
         <li><a href= "project2/process.html">P2. Website as a Container</a></li>
-        <li>P3. Standby Mode</li>
+       <li><a href= "project3/standbymode.html">P3. Standby Mode</a></li>
     </ul>
 <script>
     console.log('hello world 123');
